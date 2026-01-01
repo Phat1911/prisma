@@ -1,10 +1,5 @@
-generator client {
-  provider = "prisma-client"
-  output   = "../generated/prisma-js"
-}
-
 datasource db {
-  provider = "postgresql"
+  provider = "sqlite"
 }
 
 model Movie {
